@@ -1,0 +1,152 @@
+[
+  {
+    "id": "Q01",
+    "question": "What does clause 4.12.3 say?",
+    "expected_document": "Contract Conditions",
+    "expected_page": 1
+  },
+  {
+    "id": "Q02",
+    "question": "What is the required test frequency for WMM?",
+    "expected_document": "Quality Control Manual",
+    "expected_page": 1
+  },
+  {
+    "id": "Q03",
+    "question": "Which circular amends the DBM bitumen requirement?",
+    "expected_document": "Circular 03 DBM Bitumen",
+    "expected_page": 1
+  },
+  {
+    "id": "Q04",
+    "question": "Summarise the drainage decision in the Package 1 meeting minutes.",
+    "expected_document": "MOM Pkg1 Drainage Review",
+    "expected_page": 1
+  },
+  {
+    "id": "Q05",
+    "question": "What instruction was recorded on the scanned site instruction page?",
+    "expected_document": "Scanned Site Instruction 07",
+    "expected_page": 1
+  },
+  {
+    "id": "Q06",
+    "question": "What does clause 13.3 specify?",
+    "expected_document": "Technical Specifications",
+    "expected_page": 1
+  },
+  {
+    "id": "Q07",
+    "question": "What is the compaction requirement for WMM?",
+    "expected_document": "Circular 02 WMM Compaction",
+    "expected_page": 1
+  },
+  {
+    "id": "Q08",
+    "question": "What retention money condition applies under the contract?",
+    "expected_document": "Circular 04 Retention Money",
+    "expected_page": 1
+  },
+  {
+    "id": "Q09",
+    "question": "What are the aggregate grading requirements?",
+    "expected_document": "Technical Memo Aggregate Grading",
+    "expected_page": 1
+  },
+  {
+    "id": "Q10",
+    "question": "What safety actions were recorded in the audit meeting?",
+    "expected_document": "MOM All Safety Audit",
+    "expected_page": 1
+  },
+  {
+    "id": "Q11",
+    "question": "What is the effective date of the latest DBM amendment?",
+    "expected_document": "Circular 03 DBM Bitumen",
+    "expected_page": 1
+  },
+  {
+    "id": "Q12",
+    "question": "Which clause is amended by Circular 01?",
+    "expected_document": "Circular 01 Clause 4.12.3",
+    "expected_page": 1
+  },
+  {
+    "id": "Q13",
+    "question": "What does the contract say about site possession?",
+    "expected_document": "Contract Conditions",
+    "expected_page": 1
+  },
+  {
+    "id": "Q14",
+    "question": "What quality tests are required for granular sub-base?",
+    "expected_document": "Quality Control Manual",
+    "expected_page": 1
+  },
+  {
+    "id": "Q15",
+    "question": "What is the specified bitumen content for DBM?",
+    "expected_document": "Circular 03 DBM Bitumen",
+    "expected_page": 1
+  },
+  {
+    "id": "Q16",
+    "question": "What decision was made about bridge piling in Package 2?",
+    "expected_document": "MOM Pkg2 Bridge Piling",
+    "expected_page": 1
+  },
+  {
+    "id": "Q17",
+    "question": "What does the technical specification say about pavement thickness?",
+    "expected_document": "Technical Specifications",
+    "expected_page": 1
+  },
+  {
+    "id": "Q18",
+    "question": "What is the required frequency for field density tests?",
+    "expected_document": "Quality Control Manual",
+    "expected_page": 1
+  },
+  {
+    "id": "Q19",
+    "question": "What did the site instruction say about the scanned drawing note?",
+    "expected_document": "Scanned Site Instruction 07",
+    "expected_page": 2
+  },
+  {
+    "id": "Q20",
+    "question": "What is the procedure for submitting a contractor claim?",
+    "expected_document": "Contract Conditions",
+    "expected_page": 1
+  },
+  {
+    "id": "Q21",
+    "question": "Which package-specific minutes discuss drainage?",
+    "expected_document": "MOM Pkg1 Drainage Review",
+    "expected_page": 1
+  },
+  {
+    "id": "Q22",
+    "question": "What are the aggregate impact value limits?",
+    "expected_document": "Technical Memo Aggregate Grading",
+    "expected_page": 1
+  },
+  {
+    "id": "Q23",
+    "question": "What safety inspection actions remain open?",
+    "expected_document": "MOM All Safety Audit",
+    "expected_page": 1
+  },
+  {
+    "id": "Q24",
+    "question": "What is the project's manager's favourite colour?",
+    "expected_document": "NO_ANSWER",
+    "expected_page": 0
+  },
+  {
+    "id": "Q25",
+    "question": "What change did the corrected specification introduce?",
+    "expected_document": "Technical Specifications",
+    "expected_page": 1
+  }
+]
