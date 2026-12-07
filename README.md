@@ -1,6 +1,6 @@
 # RoadIQ — Road Project Document Assistant
 
-RoadIQ is a fresh full-stack implementation of Assignment 3. It uses a React/Vite
+RoadIQ is a fresh full-stack. It uses a React/Vite
 frontend and a single Node.js/Express backend. The backend manages authentication,
 package permissions, PDF upload and replacement, background extraction/OCR, hybrid
 retrieval, AI chat streaming, citations, feedback, and evaluation. There is no Python
